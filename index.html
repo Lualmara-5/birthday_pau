@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#dceeff" />
+    <meta
+      name="description"
+      content="Un pequeño regalo de cumpleaños preparado con cariño."
+    />
+    <title>Un día especial ✦</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <main class="experience" aria-label="Regalo de cumpleaños">
+      <div class="paper-grain" aria-hidden="true"></div>
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Inicio" id="homeLink"
+          ><span class="brand-mark"><i class="ri-sparkling-2-line"></i></span
+          ><span>un pequeño detalle</span></a
+        >
+        <div class="progress-wrap">
+          <div class="progress-track"><span id="progressBar"></span></div>
+          <span id="slideCount">01 / 06</span>
+        </div>
+        <button
+          class="music-toggle"
+          id="musicToggle"
+          type="button"
+          aria-label="Reproducir música"
+          title="Música"
+        >
+          <i class="ri-music-2-line"></i><span class="music-label">Música</span
+          ><span class="music-equalizer" aria-hidden="true"
+            ><b></b><b></b><b></b
+          ></span>
+        </button>
+        <audio
+          id="birthdayAudio"
+          src="assets/music/birthday-song.mp3"
+          preload="none"
+          loop
+        ></audio>
+      </header>
+
+      <div class="deck" id="deck">
+        <section class="slide cover active" data-slide="0" aria-label="Portada">
+          <div class="cover-wash"></div>
+          <span class="floating doodle doodle-star"
+            ><i class="ri-sparkling-2-fill"></i
+          ></span>
+          <span class="floating doodle doodle-heart"
+            ><i class="ri-heart-3-line"></i
+          ></span>
+          <div class="cover-layout">
+            <div class="cover-copy">
+              <span class="eyebrow"
+                ><span class="eyebrow-line"></span> 07 · 12 · 2026
+                <span class="eyebrow-line"></span
+              ></span>
+              <p class="cover-overline" data-content="cover.kicker">
+                hoy el día tiene algo especial
+              </p>
+              <h1>
+                Happy<br /><em>Birthday</em><span class="title-period">.</span>
+              </h1>
+              <p class="cover-recipient" id="coverName">Mi chica</p>
+              <p class="cover-description" data-content="cover.subtitle">
+                Un pequeño rincón hecho para celebrar lo bonito que es que estés
+                aquí.
+              </p>
+              <button class="primary-btn" data-next type="button">
+                <span data-content="cover.cta">Abrir mi regalo</span
+                ><i class="ri-arrow-right-line"></i>
+              </button>
+              <span class="cover-footnote"
+                ><i class="ri-heart-fill"></i> preparado con cariño, para
+                ti</span
+              >
+            </div>
+            <div class="cover-art">
+              <div
+                class="photo-polaroid cover-photo"
+                data-photo="birthday-cover.jpeg"
+                data-label="Tu portada"
+              >
+                <div class="photo-window">
+                  <img alt="Fotografía de portada" loading="lazy" />
+                  <div class="photo-fallback">
+                    <i class="ri-image-add-line"></i
+                    ><b>Tu fotografía favorita</b
+                    ><small>assets/images/birthday-cover.jpg</small>
+                  </div>
+                </div>
+                <div class="polaroid-caption" data-content="cover.photoCaption">
+                  un recuerdo para guardar
+                </div>
+                <span class="tape tape-blue"></span>
+              </div>
+              <div class="cover-sticker">
+                <span>for you</span><i class="ri-heart-fill"></i>
+              </div>
+              <span class="tiny-note">a little<br />surprise ✦</span>
+            </div>
+          </div>
+          <div class="cover-bottom">
+            <span>UNA PEQUEÑA HISTORIA</span
+            ><span
+              >DESLIZA PARA DESCUBRIR <i class="ri-arrow-down-line"></i
+            ></span>
+          </div>
+        </section>
+
+        <section
+          class="slide calendar-slide"
+          data-slide="1"
+          aria-label="Calendario"
+        >
+          <div class="section-intro">
+            <span class="section-index">01 / EL DÍA</span
+            ><span class="eyebrow">marca esta fecha</span>
+            <h2>Hay días que<br /><em>merecen brillar.</em></h2>
+            <p data-content="calendar.intro">
+              Y este diciembre guarda uno que queríamos celebrar de una manera
+              especial.
+            </p>
+          </div>
+          <div class="calendar-composition">
+            <div class="calendar-card paper-card">
+              <div class="calendar-head">
+                <span>DICIEMBRE</span><span>2026</span>
+              </div>
+              <div class="calendar-weekdays">
+                <span>L</span><span>M</span><span>M</span><span>J</span
+                ><span>V</span><span>S</span><span>D</span>
+              </div>
+              <div class="calendar-days" id="calendarDays"></div>
+              <div class="calendar-footer">
+                <i class="ri-heart-fill"></i><span>Una fecha para celebrar</span
+                ><b>07.12.26</b>
+              </div>
+              <span class="calendar-tape"></span>
+            </div>
+            <div class="date-note">
+              <span class="date-note-icon"
+                ><i class="ri-calendar-heart-line"></i
+              ></span>
+              <span class="eyebrow">guárdalo cerquita</span>
+              <h3>7 de diciembre</h3>
+              <p data-content="calendar.note">
+                El mundo sumó un motivo más para sonreír. Hoy toca celebrarte.
+              </p>
+              <span class="handwritten">¡es tu día!</span>
+            </div>
+            <span class="calendar-scribble scribble-one">✳</span
+            ><span class="calendar-scribble scribble-two">♡</span>
+          </div>
+        </section>
+
+        <section
+          class="slide gift-slide"
+          data-slide="2"
+          aria-label="Un detalle para ti"
+        >
+          <div class="section-intro centered">
+            <span class="section-index">02 / UN DETALLE</span
+            ><span class="eyebrow">hecho especialmente para ti</span>
+            <h2>Un regalo pequeño,<br /><em>con mucho significado.</em></h2>
+            <p data-content="gift.intro">
+              No viene envuelto en papel, pero sí está preparado con toda la
+              intención de hacerte sonreír.
+            </p>
+          </div>
+          <div class="gift-stage">
+            <div
+              class="gift-box"
+              id="giftBox"
+              role="button"
+              tabindex="0"
+              aria-label="Abrir el regalo"
+            >
+              <div class="gift-lid"><span></span></div>
+              <div class="gift-body">
+                <span class="gift-ribbon"></span><span class="gift-bow">♡</span>
+              </div>
+              <div class="gift-spark gift-spark-a">✦</div>
+              <div class="gift-spark gift-spark-b">✧</div>
+            </div>
+            <div class="gift-message" id="giftMessage" aria-live="polite">
+              <span class="eyebrow">una sorpresa para ti</span>
+              <h3 data-content="gift.revealTitle">
+                Hay algo bonito esperándote.
+              </h3>
+              <p data-content="gift.revealText">
+                A veces los mejores regalos son esos pequeños momentos que nos
+                recuerdan cuánto vale alguien.
+              </p>
+              <span class="gift-signature"
+                >con cariño <i class="ri-heart-fill"></i
+              ></span>
+            </div>
+          </div>
+          <p class="tap-hint" id="giftHint">
+            <i class="ri-cursor-line"></i> Toca el regalo para descubrirlo
+          </p>
+          <div class="gift-polaroids">
+            <div class="mini-photo" data-photo="photo-1.jpeg">
+              <img alt="Fotografía 1" loading="lazy" />
+              <div class="photo-fallback">
+                <i class="ri-image-add-line"></i><small>photo-1.jpg</small>
+              </div>
+              <span>un instante</span>
+            </div>
+            <div class="mini-photo" data-photo="photo-2.jpeg">
+              <img alt="Fotografía 2" loading="lazy" />
+              <div class="photo-fallback">
+                <i class="ri-image-add-line"></i><small>photo-2.jpg</small>
+              </div>
+              <span>una sonrisa</span>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="slide gallery-slide"
+          data-slide="3"
+          aria-label="Fotografías"
+        >
+          <div class="section-intro centered">
+            <span class="section-index">03 / PEQUEÑOS RECUERDOS</span
+            ><span class="eyebrow">un álbum para ti</span>
+            <h2>Hay cosas bonitas<br /><em>que merecen quedarse.</em></h2>
+            <p data-content="gallery.intro">
+              Un espacio para esos momentos, detalles y sonrisas que hacen
+              especial tu historia.
+            </p>
+          </div>
+          <div class="scrapbook-grid">
+            <figure class="scrap-photo photo-large" data-photo="photo-3a.jpeg">
+              <div class="scrap-image">
+                <img alt="Fotografía 3" loading="lazy" />
+                <div class="photo-fallback">
+                  <i class="ri-image-add-line"></i><b>Tu fotografía aquí</b
+                  ><small>photo-3.jpg</small>
+                </div>
+              </div>
+              <figcaption data-content="gallery.caption1">
+                Una fotico sacando al lengua, me encata.
+              </figcaption>
+              <span class="pin"></span>
+            </figure>
+            <figure
+              class="scrap-photo photo-small photo-tilt"
+              data-photo="photo-4a.jpeg"
+            >
+              <div class="scrap-image">
+                <img alt="Fotografía 4" loading="lazy" />
+                <div class="photo-fallback">
+                  <i class="ri-image-add-line"></i><b>Una sonrisa</b
+                  ><small>photo-4.jpg</small>
+                </div>
+              </div>
+              <figcaption data-content="gallery.caption2">
+                Esos ojos tan puros
+              </figcaption>
+              <span class="paper-tape"></span>
+            </figure>
+            <div class="scrap-note">
+              <span class="note-spark">✳</span
+              ><span class="eyebrow">para recordar</span>
+              <p data-content="gallery.note">
+                Que nunca te falten razones para dudar de ti misma, ni de tu
+                belleza ni de tus capacidades ni de nada. Tú eres capaz de
+                todoooo.
+              </p>
+              <span class="note-heart">♡</span>
+            </div>
+            <figure class="scrap-photo photo-wide" data-photo="photo-5a.jpeg">
+              <div class="scrap-image">
+                <img alt="Fotografía 5" loading="lazy" />
+                <div class="photo-fallback">
+                  <i class="ri-image-add-line"></i><b>Otro recuerdo bonito</b
+                  ><small>photo-5.jpg</small>
+                </div>
+              </div>
+              <figcaption data-content="gallery.caption3">
+                un pedacito de ti
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section
+          class="slide letter-slide"
+          data-slide="4"
+          aria-label="Dedicatoria"
+        >
+          <div class="letter-wrap">
+            <div class="letter-side">
+              <span class="section-index">04 / UNAS PALABRAS</span
+              ><span class="eyebrow">abre esta notita cuando quieras</span>
+              <div class="letter-stamp">
+                <i class="ri-mail-open-heart-line"></i><span>for you</span>
+              </div>
+              <img
+                class="letter-snoopy gif-slot"
+                data-local="snoopy-3.gif"
+                data-external="https://media1.tenor.com/m/Qt82zzHYDbUAAAAC/happy-new-year-snoopy.gif"
+                alt="Snoopy con cariño"
+                loading="lazy"
+              />
+            </div>
+            <article class="letter-paper">
+              <span class="letter-paper-top"
+                >UNA CARTA PARA TI <i class="ri-heart-3-fill"></i
+              ></span>
+              <h2 data-content="letter.title">Mi chica,</h2>
+              <div class="letter-divider">
+                <span></span><i class="ri-sparkling-2-fill"></i><span></span>
+              </div>
+              <p data-content="letter.paragraph1">
+                Espero que este nuevo año de vida llegue cargado de momentos que
+                te hagan feliz, experiencias que te sorprendan, te agraden y que
+                tus sueños encuentren su camino para hacerse realidad
+              </p>
+              <p data-content="letter.paragraph2">
+                Que hoy te consientan mucho (espero, porque si estuvieras acá lo
+                haría yo), que encuentres motivos para reír y que puedas
+                disfrutar cada instante, porque eres una persona increiblee y
+                espero que la vida te devuelva en cosas bonitas toda la luz que
+                compartes.
+              </p>
+              <p data-content="letter.paragraph3">
+                Gracias por ser tú misma. Que este nuevo capítulo tenga
+                historias preciosas y muchas razones para sentirte orgullosa de
+                quien eres.
+              </p>
+              <p class="letter-closing" data-content="letter.closing">
+                Feliz cumpleaños. Que tengas un día tan especial como tú.
+              </p>
+              <div class="letter-sign">
+                <span>con mucho cariño,</span
+                ><b data-content="signature">Alejo</b>
+              </div>
+              <span class="letter-corner">♡</span>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="slide finale-slide"
+          data-slide="5"
+          aria-label="Despedida"
+        >
+          <div class="finale-orbit orbit-one"></div>
+          <div class="finale-orbit orbit-two"></div>
+          <div class="finale-content">
+            <span class="finale-icon"><i class="ri-gift-2-line"></i></span>
+            <span class="eyebrow">esto es solo el comienzo</span>
+            <h2 data-content="finale.title">
+              Que lo bonito<br /><em>te encuentre siempre.</em>
+            </h2>
+            <p data-content="finale.message">
+              Ojalá este pequeño detalle te haya regalado una sonrisa. Que lo
+              que viene esté lleno de momentos que valga la pena guardar.
+            </p>
+            <div class="finale-snoopy">
+              <img
+                class="gif-slot"
+                data-local="snoopy-2.gif"
+                data-external="https://media1.tenor.com/m/xfCdetsEDxUAAAAC/snoopy-woodstock.gif"
+                alt="Snoopy y Woodstock"
+                loading="lazy"
+              />
+            </div>
+            <div class="final-signoff">
+              <span>hasta pronto,</span><b data-content="signature">Alejo</b
+              ><i class="ri-heart-fill"></i>
+            </div>
+            <button class="replay-btn" id="replayBtn" type="button">
+              <i class="ri-restart-line"></i> Volver a descubrir
+            </button>
+          </div>
+          <span class="finale-foot"
+            >07 · 12 · 2026 <span>✦</span> HECHO CON CARIÑO</span
+          >
+        </section>
+      </div>
+
+      <footer class="navigation">
+        <button
+          class="nav-btn"
+          id="prevBtn"
+          type="button"
+          aria-label="Sección anterior"
+        >
+          <i class="ri-arrow-left-line"></i><span>Back</span>
+        </button>
+        <div class="nav-center">
+          <div
+            class="dots"
+            id="dots"
+            aria-label="Navegación por secciones"
+          ></div>
+          <span id="navLabel">LA PORTADA</span>
+        </div>
+        <button class="nav-btn nav-next" id="nextBtn" type="button">
+          <span>Next</span><i class="ri-arrow-right-line"></i>
+        </button>
+      </footer>
+    </main>
+    <script src="js/content.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
